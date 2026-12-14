@@ -2,67 +2,56 @@
 window.TOTEAT_DATA = {
   "error": null,
   "ultimo_cierre": {
-    "fecha": "23/11/2026",
-    "fecha_iso": "2026-11-23",
-    "turno": "1494747985014084-00001-20261123TB.001",
-    "apertura": "",
+    "fecha": "04/12/2026",
+    "fecha_iso": "2026-12-04",
+    "turno": "1494747985014084-00001-20261204TB.001",
+    "apertura": "2026-12-04T13:28:08",
     "cierre": "",
-    "total_ventas": 54050.0,
-    "total_neto": 48594.0,
-    "total_iva": 9236.0,
-    "n_ordenes": 5,
-    "n_anuladas": 1,
-    "efectivo": 0,
-    "tarjeta": 58251.0,
+    "total_ventas": 9300.0,
+    "total_neto": 7815.0,
+    "total_iva": 1485.0,
+    "n_ordenes": 1,
+    "n_anuladas": 0,
+    "efectivo": 10000.0,
+    "tarjeta": 0,
     "productos_top": [
-      {
-        "nombre": "Completo Italiano",
-        "cantidad": 3,
-        "total": 15470.0
-      },
-      {
-        "nombre": "Churrasco",
-        "cantidad": 1,
-        "total": 8490.0
-      },
-      {
-        "nombre": "Pepperoni",
-        "cantidad": 1,
-        "total": 8390.0
-      },
-      {
-        "nombre": "Bebida 350 cc",
-        "cantidad": 4,
-        "total": 7560.0
-      },
       {
         "nombre": "Menú ejecutivo",
         "cantidad": 1,
         "total": 7000.0
       },
       {
-        "nombre": "Promo completo italiano",
+        "nombre": "Jugo natural 350 cc",
         "cantidad": 1,
-        "total": 3990.0
-      },
-      {
-        "nombre": "Agua mineral 500 ml",
-        "cantidad": 1,
-        "total": 1590.0
-      },
-      {
-        "nombre": "Medialuna argentina",
-        "cantidad": 1,
-        "total": 1560.0
-      },
-      {
-        "nombre": "Limón soda",
-        "cantidad": 1,
-        "total": 0.0
+        "total": 2300.0
       }
     ]
   },
   "historial_cierres": [
+    {
+      "fecha": "2026-12-04",
+      "turno": "1494747985014084-00001-20261204TB.001"
+    },
+    {
+      "fecha": "2026-12-03",
+      "turno": "1494747985014084-00001-20261203TB.001"
+    },
+    {
+      "fecha": "2026-12-02",
+      "turno": "1494747985014084-00001-20261202TB.001"
+    },
+    {
+      "fecha": "2026-12-01",
+      "turno": "1494747985014084-00001-20261201TB.001"
+    },
+    {
+      "fecha": "2026-11-30",
+      "turno": "1494747985014084-00001-20261130TB.001"
+    },
+    {
+      "fecha": "2026-11-26",
+      "turno": "1494747985014084-00001-20261126TB.001"
+    },
     {
       "fecha": "2026-11-23",
       "turno": "1494747985014084-00001-20261123TB.001"
@@ -94,32 +83,8 @@ window.TOTEAT_DATA = {
     {
       "fecha": "2026-11-09",
       "turno": "1494747985014084-00001-20261109TB.001"
-    },
-    {
-      "fecha": "2026-11-06",
-      "turno": "1494747985014084-00001-20261106TB.001"
-    },
-    {
-      "fecha": "2026-11-05",
-      "turno": "1494747985014084-00001-20261105TB.001"
-    },
-    {
-      "fecha": "2026-11-04",
-      "turno": "1494747985014084-00001-20261104TB.001"
-    },
-    {
-      "fecha": "2026-11-03",
-      "turno": "1494747985014084-00001-20261103TB.001"
-    },
-    {
-      "fecha": "2026-11-02",
-      "turno": "1494747985014084-00001-20261102TB.001"
-    },
-    {
-      "fecha": "2026-10-30",
-      "turno": "1494747985014084-00001-20261030TB.001"
     }
   ],
-  "total_cierres_historicos": 249,
-  "actualizadoEl": "25/11/2026 00:38"
+  "total_cierres_historicos": 255,
+  "actualizadoEl": "04/12/2026 13:04"
 };
