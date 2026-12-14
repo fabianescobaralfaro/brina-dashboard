@@ -117,28 +117,28 @@
       },
       {
         "hora": 16,
-        "monto": 23860,
-        "acumulado": 235370
+        "monto": 36150,
+        "acumulado": 247660
       },
       {
         "hora": 17,
         "monto": 11400,
-        "acumulado": 246770
+        "acumulado": 259060
       },
       {
         "hora": 18,
         "monto": 5400,
-        "acumulado": 252170
+        "acumulado": 264460
       },
       {
         "hora": 19,
         "monto": 10050,
-        "acumulado": 262220
+        "acumulado": 274510
       },
       {
         "hora": 20,
         "monto": 1650,
-        "acumulado": 263870
+        "acumulado": 276160
       }
     ],
     "ventas_por_hora_pos": {
@@ -193,33 +193,33 @@
         },
         {
           "hora": 16,
-          "ventas": 15190,
+          "ventas": 27480,
           "propinas": 0,
-          "acumulado": 133840
+          "acumulado": 146130
         },
         {
           "hora": 17,
           "ventas": 11400,
           "propinas": 0,
-          "acumulado": 145240
+          "acumulado": 157530
         },
         {
           "hora": 18,
           "ventas": 5400,
           "propinas": 0,
-          "acumulado": 150640
+          "acumulado": 162930
         },
         {
           "hora": 19,
           "ventas": 10050,
           "propinas": 0,
-          "acumulado": 160690
+          "acumulado": 172980
         },
         {
           "hora": 20,
           "ventas": 1650,
           "propinas": 0,
-          "acumulado": 162340
+          "acumulado": 174630
         }
       ],
       "6010B232511900275": [
