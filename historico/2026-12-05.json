@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-05",
+  "haulmer": {
+    "informe_dia": {
+      "propinas": 1569
+    },
+    "informe_mes": {},
+    "ventas_hoy": {},
+    "ventas_por_hora": [
+      {
+        "hora": 9,
+        "monto": 6000,
+        "acumulado": 6000
+      },
+      {
+        "hora": 10,
+        "monto": 8950,
+        "acumulado": 14950
+      },
+      {
+        "hora": 11,
+        "monto": 28240,
+        "acumulado": 43190
+      },
+      {
+        "hora": 12,
+        "monto": 26300,
+        "acumulado": 69490
+      },
+      {
+        "hora": 13,
+        "monto": 18400,
+        "acumulado": 87890
+      },
+      {
+        "hora": 14,
+        "monto": 22150,
+        "acumulado": 110040
+      },
+      {
+        "hora": 15,
+        "monto": 4400,
+        "acumulado": 114440
+      }
+    ],
+    "ventas_por_hora_pos": {
+      "PB1T238420182": [
+        {
+          "hora": 9,
+          "ventas": 6000,
+          "propinas": 0,
+          "acumulado": 6000
+        },
+        {
+          "hora": 10,
+          "ventas": 8950,
+          "propinas": 0,
+          "acumulado": 14950
+        },
+        {
+          "hora": 11,
+          "ventas": 18450,
+          "propinas": 0,
+          "acumulado": 33400
+        },
+        {
+          "hora": 12,
+          "ventas": 20400,
+          "propinas": 0,
+          "acumulado": 53800
+        },
+        {
+          "hora": 13,
+          "ventas": 18400,
+          "propinas": 0,
+          "acumulado": 72200
+        },
+        {
+          "hora": 14,
+          "ventas": 22150,
+          "propinas": 0,
+          "acumulado": 94350
+        },
+        {
+          "hora": 15,
+          "ventas": 4400,
+          "propinas": 0,
+          "acumulado": 98750
+        }
+      ],
+      "6010B232511900275": [
+        {
+          "hora": 11,
+          "ventas": 9790,
+          "propinas": 979,
+          "acumulado": 9790
+        },
+        {
+          "hora": 12,
+          "ventas": 5900,
+          "propinas": 590,
+          "acumulado": 15690
+        }
+      ]
+    }
+  },
+  "toteat": null,
+  "rappi": null,
+  "pedidosya": null
+}
