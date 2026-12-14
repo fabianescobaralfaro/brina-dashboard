@@ -1,0 +1,428 @@
+{
+  "fecha": "2026-11-27",
+  "haulmer": {
+    "actualizadoEl": "26/11/2026 23:59",
+    "error": null,
+    "informe_dia": {
+      "periodo": "Día",
+      "monto_neto": 0,
+      "iva": 0,
+      "monto_ventas": 0,
+      "monto_exento": 0,
+      "propinas": 0,
+      "debito": 0,
+      "credito": 0,
+      "efectivo": 0,
+      "pos_breakdown": [
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 0,
+          "debito": 0,
+          "credito": 0,
+          "efectivo": 0,
+          "propinas": 0
+        }
+      ],
+      "n_tx_debito": 0,
+      "n_tx_credito": 0,
+      "n_tx_efectivo": 0,
+      "n_tx_total": 0
+    },
+    "informe_semana": {
+      "periodo": "Semana",
+      "monto_neto": 856180,
+      "iva": 162706,
+      "monto_ventas": 1018886,
+      "monto_exento": 1018886,
+      "propinas": 19676,
+      "debito": 585234,
+      "credito": 39500,
+      "efectivo": 413830,
+      "pos_breakdown": [
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 797806,
+          "debito": 438186,
+          "credito": 36400,
+          "efectivo": 323220,
+          "propinas": 0
+        },
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 240758,
+          "debito": 147048,
+          "credito": 3100,
+          "efectivo": 90610,
+          "propinas": 0
+        }
+      ],
+      "n_tx_debito": 171,
+      "n_tx_credito": 12,
+      "n_tx_efectivo": 213,
+      "n_tx_total": 396
+    },
+    "informe_mes": {
+      "periodo": "Mes",
+      "monto_neto": 0,
+      "iva": 0,
+      "monto_ventas": 0,
+      "monto_exento": 0,
+      "propinas": 0,
+      "debito": 0,
+      "credito": 0,
+      "efectivo": 0,
+      "pos_breakdown": [
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 0,
+          "debito": 0,
+          "credito": 0,
+          "efectivo": 0,
+          "propinas": 0
+        }
+      ],
+      "n_tx_debito": 0,
+      "n_tx_credito": 0,
+      "n_tx_efectivo": 0,
+      "n_tx_total": 0
+    },
+    "dte": {
+      "total_declarado": 0,
+      "total": 0,
+      "boletas": 0,
+      "facturas": 0,
+      "monto_boletas": 0,
+      "monto_facturas": 0,
+      "documentos": [],
+      "paginas_leidas": 1,
+      "nota": ""
+    },
+    "abonos": {
+      "abonos": [],
+      "total_abonado": 0,
+      "total_comision": 0,
+      "comision_pct": 1.99,
+      "transacciones_hoy": [],
+      "total_ventas_hoy": 0,
+      "n_transacciones_hoy": 0
+    },
+    "ventas_hoy": {
+      "total_dia": 0,
+      "transacciones": []
+    },
+    "ventas_por_hora": [
+      {
+        "hora": 8,
+        "monto": 24000,
+        "acumulado": 24000
+      },
+      {
+        "hora": 9,
+        "monto": 10700,
+        "acumulado": 34700
+      },
+      {
+        "hora": 10,
+        "monto": 19150,
+        "acumulado": 53850
+      },
+      {
+        "hora": 11,
+        "monto": 35800,
+        "acumulado": 89650
+      },
+      {
+        "hora": 12,
+        "monto": 29500,
+        "acumulado": 119150
+      },
+      {
+        "hora": 13,
+        "monto": 43950,
+        "acumulado": 163100
+      },
+      {
+        "hora": 14,
+        "monto": 18800,
+        "acumulado": 181900
+      },
+      {
+        "hora": 15,
+        "monto": 20450,
+        "acumulado": 202350
+      },
+      {
+        "hora": 16,
+        "monto": 14450,
+        "acumulado": 216800
+      },
+      {
+        "hora": 17,
+        "monto": 7800,
+        "acumulado": 224600
+      },
+      {
+        "hora": 18,
+        "monto": 9900,
+        "acumulado": 234500
+      },
+      {
+        "hora": 19,
+        "monto": 29250,
+        "acumulado": 263750
+      },
+      {
+        "hora": 20,
+        "monto": 1000,
+        "acumulado": 264750
+      },
+      {
+        "hora": 23,
+        "monto": 8450,
+        "acumulado": 273200
+      }
+    ],
+    "ventas_por_hora_pos": {
+      "PB1T238420182": [
+        {
+          "hora": 8,
+          "ventas": 24000,
+          "propinas": 0,
+          "acumulado": 24000
+        },
+        {
+          "hora": 9,
+          "ventas": 10700,
+          "propinas": 0,
+          "acumulado": 34700
+        },
+        {
+          "hora": 10,
+          "ventas": 19150,
+          "propinas": 0,
+          "acumulado": 53850
+        },
+        {
+          "hora": 11,
+          "ventas": 15300,
+          "propinas": 0,
+          "acumulado": 69150
+        },
+        {
+          "hora": 12,
+          "ventas": 29500,
+          "propinas": 0,
+          "acumulado": 98650
+        },
+        {
+          "hora": 13,
+          "ventas": 43950,
+          "propinas": 0,
+          "acumulado": 142600
+        },
+        {
+          "hora": 14,
+          "ventas": 18800,
+          "propinas": 0,
+          "acumulado": 161400
+        },
+        {
+          "hora": 15,
+          "ventas": 20450,
+          "propinas": 0,
+          "acumulado": 181850
+        },
+        {
+          "hora": 16,
+          "ventas": 14450,
+          "propinas": 0,
+          "acumulado": 196300
+        },
+        {
+          "hora": 17,
+          "ventas": 7800,
+          "propinas": 0,
+          "acumulado": 204100
+        },
+        {
+          "hora": 18,
+          "ventas": 9900,
+          "propinas": 0,
+          "acumulado": 214000
+        },
+        {
+          "hora": 19,
+          "ventas": 29250,
+          "propinas": 0,
+          "acumulado": 243250
+        },
+        {
+          "hora": 20,
+          "ventas": 1000,
+          "propinas": 0,
+          "acumulado": 244250
+        },
+        {
+          "hora": 23,
+          "ventas": 8450,
+          "propinas": 0,
+          "acumulado": 252700
+        }
+      ],
+      "6010B232511900275": [
+        {
+          "hora": 11,
+          "ventas": 20500,
+          "propinas": 1000,
+          "acumulado": 20500
+        }
+      ]
+    }
+  },
+  "toteat": {
+    "error": null,
+    "ultimo_cierre": {
+      "fecha": "26/11/2026",
+      "fecha_iso": "2026-11-26",
+      "turno": "1494747985014084-00001-20261126TB.001",
+      "apertura": "2026-11-26T17:38:38",
+      "cierre": "",
+      "total_ventas": 19960.0,
+      "total_neto": 19949.0,
+      "total_iva": 3791.0,
+      "n_ordenes": 2,
+      "n_anuladas": 0,
+      "efectivo": 9889.0,
+      "tarjeta": 12067.0,
+      "productos_top": [
+        {
+          "nombre": "Manzo",
+          "cantidad": 1,
+          "total": 8990.0
+        },
+        {
+          "nombre": "Margherita",
+          "cantidad": 1,
+          "total": 7190.0
+        },
+        {
+          "nombre": "Bebida 350 cc",
+          "cantidad": 2,
+          "total": 3780.0
+        }
+      ]
+    },
+    "historial_cierres": [
+      {
+        "fecha": "2026-11-26",
+        "turno": "1494747985014084-00001-20261126TB.001"
+      },
+      {
+        "fecha": "2026-11-23",
+        "turno": "1494747985014084-00001-20261123TB.001"
+      },
+      {
+        "fecha": "2026-11-20",
+        "turno": "1494747985014084-00001-20261120TB.001"
+      },
+      {
+        "fecha": "2026-11-19",
+        "turno": "1494747985014084-00001-20261119TB.001"
+      },
+      {
+        "fecha": "2026-11-18",
+        "turno": "1494747985014084-00001-20261118TB.001"
+      },
+      {
+        "fecha": "2026-11-17",
+        "turno": "1494747985014084-00001-20261117TB.001"
+      },
+      {
+        "fecha": "2026-11-12",
+        "turno": "1494747985014084-00001-20261112TB.001"
+      },
+      {
+        "fecha": "2026-11-11",
+        "turno": "1494747985014084-00001-20261111TB.001"
+      },
+      {
+        "fecha": "2026-11-09",
+        "turno": "1494747985014084-00001-20261109TB.001"
+      },
+      {
+        "fecha": "2026-11-06",
+        "turno": "1494747985014084-00001-20261106TB.001"
+      },
+      {
+        "fecha": "2026-11-05",
+        "turno": "1494747985014084-00001-20261105TB.001"
+      },
+      {
+        "fecha": "2026-11-04",
+        "turno": "1494747985014084-00001-20261104TB.001"
+      },
+      {
+        "fecha": "2026-11-03",
+        "turno": "1494747985014084-00001-20261103TB.001"
+      },
+      {
+        "fecha": "2026-11-02",
+        "turno": "1494747985014084-00001-20261102TB.001"
+      }
+    ],
+    "total_cierres_historicos": 250,
+    "actualizadoEl": "27/11/2026 00:01"
+  },
+  "pedidosya": {
+    "error": null,
+    "estado_local": "CLOSED",
+    "cerrado_hasta": null,
+    "cerrado_razon": null,
+    "tier": "NONE",
+    "tier_periodo": {
+      "desde": "2026-08-01",
+      "hasta": "2026-10-31"
+    },
+    "metricas_tier": {
+      "calificacion": "3.8",
+      "pedidos_volumen": "8",
+      "tasa_fallo": "42.86",
+      "pedidos_incorrectos": "37.5",
+      "tiempo_espera": "222.86"
+    },
+    "benchmark": {
+      "fecha_datos": "",
+      "dias_agregados": 7,
+      "revenue_percentil90": 0,
+      "orders_percentil90": 0,
+      "avg_basket_percentil90": 0,
+      "cohort_size": 0,
+      "area": "",
+      "cuisine": ""
+    },
+    "performance_7d": [],
+    "heatmap": [],
+    "actualizadoEl": "27/11/2026 00:02"
+  },
+  "rappi": {
+    "error": null,
+    "store_name": "Brina Pizzeria",
+    "is_enabled": false,
+    "store_tier": "standard",
+    "ventas_7d": {
+      "total_amount": 0,
+      "total_orders": 0,
+      "orders_avg": 0,
+      "users_count": 0,
+      "new_users_count": 0,
+      "last_week": []
+    },
+    "indicadores": {
+      "cancellation_pct": 0,
+      "error_pct": 0,
+      "availability_pct": 0,
+      "cooking_time_avg": 0
+    },
+    "actualizadoEl": "27/11/2026 00:02"
+  }
+}
