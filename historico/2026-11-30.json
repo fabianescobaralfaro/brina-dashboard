@@ -1,0 +1,397 @@
+{
+  "fecha": "2026-11-30",
+  "haulmer": {
+    "actualizadoEl": "30/11/2026 09:07",
+    "error": null,
+    "informe_dia": {
+      "periodo": "Día",
+      "monto_neto": 26933,
+      "iva": 5117,
+      "monto_ventas": 32050,
+      "monto_exento": 32050,
+      "propinas": 12016,
+      "debito": 17150,
+      "credito": 14900,
+      "efectivo": 14900,
+      "pos_breakdown": [
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 32050,
+          "debito": 17150,
+          "credito": 0,
+          "efectivo": 14900,
+          "propinas": 0
+        },
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 0,
+          "debito": 0,
+          "credito": 0,
+          "efectivo": 0,
+          "propinas": 0
+        }
+      ],
+      "n_tx_debito": 3,
+      "n_tx_credito": 0,
+      "n_tx_efectivo": 3,
+      "n_tx_total": 6
+    },
+    "informe_semana": {
+      "periodo": "Semana",
+      "monto_neto": 0,
+      "iva": 0,
+      "monto_ventas": 0,
+      "monto_exento": 0,
+      "propinas": 0,
+      "debito": 0,
+      "credito": 0,
+      "efectivo": 0,
+      "pos_breakdown": [
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 0,
+          "debito": 0,
+          "credito": 0,
+          "efectivo": 0,
+          "propinas": 0
+        }
+      ],
+      "n_tx_debito": 0,
+      "n_tx_credito": 0,
+      "n_tx_efectivo": 0,
+      "n_tx_total": 0
+    },
+    "informe_mes": {
+      "periodo": "Mes",
+      "monto_neto": 26933,
+      "iva": 5117,
+      "monto_ventas": 32050,
+      "monto_exento": 32050,
+      "propinas": 0,
+      "debito": 17150,
+      "credito": 14900,
+      "efectivo": 14900,
+      "pos_breakdown": [
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 32050,
+          "debito": 17150,
+          "credito": 0,
+          "efectivo": 14900,
+          "propinas": 0
+        },
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 0,
+          "debito": 0,
+          "credito": 0,
+          "efectivo": 0,
+          "propinas": 0
+        }
+      ],
+      "n_tx_debito": 3,
+      "n_tx_credito": 0,
+      "n_tx_efectivo": 3,
+      "n_tx_total": 6
+    },
+    "dte": {
+      "total_declarado": 0,
+      "total": 0,
+      "boletas": 0,
+      "facturas": 0,
+      "monto_boletas": 0,
+      "monto_facturas": 0,
+      "documentos": [],
+      "paginas_leidas": 1,
+      "nota": ""
+    },
+    "abonos": {
+      "abonos": [
+        {
+          "fecha": "30/11/2026",
+          "ventas_abonadas": 17150,
+          "comision": 340,
+          "total_abonado": 16810
+        }
+      ],
+      "total_abonado": 16810,
+      "total_comision": 340,
+      "comision_pct": 1.99,
+      "transacciones_hoy": [
+        {
+          "n_tx": "110024535276",
+          "monto": 6000,
+          "tipo": "Débito",
+          "estado": "Aprobada",
+          "fecha": "30-11-2026",
+          "comision_pct": 1.99,
+          "comision_valor": 119,
+          "neto": 5881,
+          "serial": "700081814025"
+        },
+        {
+          "n_tx": "700081814025",
+          "monto": 5150,
+          "tipo": "Débito",
+          "estado": "Aprobada",
+          "fecha": "30-11-2026",
+          "comision_pct": 1.99,
+          "comision_valor": 102,
+          "neto": 5048,
+          "serial": "600081824493"
+        },
+        {
+          "n_tx": "600081824493",
+          "monto": 6000,
+          "tipo": "Débito",
+          "estado": "Aprobada",
+          "fecha": "30-11-2026",
+          "comision_pct": 1.99,
+          "comision_valor": 119,
+          "neto": 5881,
+          "serial": "110024373196"
+        }
+      ],
+      "total_ventas_hoy": 17150,
+      "n_transacciones_hoy": 3
+    },
+    "ventas_hoy": {
+      "total_dia": 0,
+      "transacciones": []
+    },
+    "ventas_por_hora": [
+      {
+        "hora": 8,
+        "monto": 32050,
+        "acumulado": 32050
+      },
+      {
+        "hora": 9,
+        "monto": 9950,
+        "acumulado": 42000
+      },
+      {
+        "hora": 10,
+        "monto": 32400,
+        "acumulado": 74400
+      },
+      {
+        "hora": 11,
+        "monto": 20050,
+        "acumulado": 94450
+      },
+      {
+        "hora": 12,
+        "monto": 52550,
+        "acumulado": 147000
+      },
+      {
+        "hora": 13,
+        "monto": 52730,
+        "acumulado": 199730
+      },
+      {
+        "hora": 14,
+        "monto": 36510,
+        "acumulado": 236240
+      },
+      {
+        "hora": 15,
+        "monto": 50620,
+        "acumulado": 286860
+      },
+      {
+        "hora": 16,
+        "monto": 9550,
+        "acumulado": 296410
+      },
+      {
+        "hora": 17,
+        "monto": 25330,
+        "acumulado": 321740
+      },
+      {
+        "hora": 18,
+        "monto": 22040,
+        "acumulado": 343780
+      },
+      {
+        "hora": 19,
+        "monto": 16700,
+        "acumulado": 360480
+      }
+    ],
+    "ventas_por_hora_pos": {
+      "PB1T238420182": [
+        {
+          "hora": 8,
+          "ventas": 32050,
+          "propinas": 0,
+          "acumulado": 32050
+        },
+        {
+          "hora": 9,
+          "ventas": 9950,
+          "propinas": 0,
+          "acumulado": 42000
+        },
+        {
+          "hora": 10,
+          "ventas": 26900,
+          "propinas": 0,
+          "acumulado": 68900
+        },
+        {
+          "hora": 11,
+          "ventas": 20050,
+          "propinas": 0,
+          "acumulado": 88950
+        },
+        {
+          "hora": 12,
+          "ventas": 23150,
+          "propinas": 0,
+          "acumulado": 112100
+        },
+        {
+          "hora": 13,
+          "ventas": 15370,
+          "propinas": 0,
+          "acumulado": 127470
+        },
+        {
+          "hora": 14,
+          "ventas": 20250,
+          "propinas": 0,
+          "acumulado": 147720
+        },
+        {
+          "hora": 15,
+          "ventas": 9200,
+          "propinas": 0,
+          "acumulado": 156920
+        },
+        {
+          "hora": 16,
+          "ventas": 9550,
+          "propinas": 0,
+          "acumulado": 166470
+        },
+        {
+          "hora": 17,
+          "ventas": 6950,
+          "propinas": 0,
+          "acumulado": 173420
+        },
+        {
+          "hora": 18,
+          "ventas": 5650,
+          "propinas": 0,
+          "acumulado": 179070
+        },
+        {
+          "hora": 19,
+          "ventas": 16700,
+          "propinas": 0,
+          "acumulado": 195770
+        }
+      ],
+      "6010B232511900275": [
+        {
+          "hora": 10,
+          "ventas": 5500,
+          "propinas": 550,
+          "acumulado": 5500
+        },
+        {
+          "hora": 12,
+          "ventas": 29400,
+          "propinas": 2940,
+          "acumulado": 34900
+        },
+        {
+          "hora": 13,
+          "ventas": 37360,
+          "propinas": 0,
+          "acumulado": 72260
+        },
+        {
+          "hora": 14,
+          "ventas": 16260,
+          "propinas": 1626,
+          "acumulado": 88520
+        },
+        {
+          "hora": 15,
+          "ventas": 41420,
+          "propinas": 4142,
+          "acumulado": 129940
+        },
+        {
+          "hora": 17,
+          "ventas": 18380,
+          "propinas": 1119,
+          "acumulado": 148320
+        },
+        {
+          "hora": 18,
+          "ventas": 16390,
+          "propinas": 1639,
+          "acumulado": 164710
+        }
+      ]
+    }
+  },
+  "pedidosya": {
+    "error": null,
+    "estado_local": "CLOSED",
+    "cerrado_hasta": null,
+    "cerrado_razon": null,
+    "tier": "NONE",
+    "tier_periodo": {
+      "desde": "2026-08-01",
+      "hasta": "2026-10-31"
+    },
+    "metricas_tier": {
+      "calificacion": "3.8",
+      "pedidos_volumen": "8",
+      "tasa_fallo": "42.86",
+      "pedidos_incorrectos": "37.5",
+      "tiempo_espera": "222.86"
+    },
+    "benchmark": {
+      "fecha_datos": "",
+      "dias_agregados": 7,
+      "revenue_percentil90": 0,
+      "orders_percentil90": 0,
+      "avg_basket_percentil90": 0,
+      "cohort_size": 0,
+      "area": "",
+      "cuisine": ""
+    },
+    "performance_7d": [],
+    "heatmap": [],
+    "actualizadoEl": "30/11/2026 09:09"
+  },
+  "rappi": {
+    "error": null,
+    "store_name": "Brina Pizzeria",
+    "is_enabled": false,
+    "store_tier": "standard",
+    "ventas_7d": {
+      "total_amount": 0,
+      "total_orders": 0,
+      "orders_avg": 0,
+      "users_count": 0,
+      "new_users_count": 0,
+      "last_week": []
+    },
+    "indicadores": {
+      "cancellation_pct": 0,
+      "error_pct": 0,
+      "availability_pct": 0,
+      "cooking_time_avg": 0
+    },
+    "actualizadoEl": "30/11/2026 09:09"
+  }
+}
