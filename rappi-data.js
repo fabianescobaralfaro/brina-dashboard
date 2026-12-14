@@ -18,5 +18,5 @@ window.RAPPI_DATA = {
     "availability_pct": 0,
     "cooking_time_avg": 0
   },
-  "actualizadoEl": "25/11/2026 00:03"
+  "actualizadoEl": "04/12/2026 13:07"
 };
