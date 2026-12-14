@@ -1,0 +1,220 @@
+{
+  "fecha": "2026-12-11",
+  "haulmer": {
+    "error": null,
+    "informe_dia": {
+      "monto_ventas": 279660,
+      "debito": 158610,
+      "credito": 18700,
+      "efectivo": 102350,
+      "monto_neto": 0,
+      "iva": 0,
+      "propinas": 3349,
+      "efectivo_propinas": 0,
+      "efectivo_redondeo": 0,
+      "n_tx_debito": 58,
+      "n_tx_credito": 7,
+      "n_tx_efectivo": 58,
+      "n_tx_total": 123,
+      "periodo": "Personalizado",
+      "pos_breakdown": [
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 33490,
+          "debito": 26590,
+          "credito": 6900,
+          "efectivo": 0,
+          "propinas": 3349,
+          "n_tx_debito": 4,
+          "n_tx_credito": 1,
+          "n_tx_efectivo": 0,
+          "n_tx_total": 5
+        },
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 246170,
+          "debito": 132020,
+          "credito": 11800,
+          "efectivo": 102350,
+          "propinas": 0,
+          "n_tx_debito": 54,
+          "n_tx_credito": 6,
+          "n_tx_efectivo": 58,
+          "n_tx_total": 118
+        }
+      ]
+    },
+    "ventas_hoy": {
+      "total_dia": 279660,
+      "transacciones": []
+    },
+    "ventas_por_hora": [
+      {
+        "hora": 8,
+        "monto": 2700,
+        "acumulado": 2700
+      },
+      {
+        "hora": 9,
+        "monto": 17900,
+        "acumulado": 20600
+      },
+      {
+        "hora": 10,
+        "monto": 36400,
+        "acumulado": 57000
+      },
+      {
+        "hora": 11,
+        "monto": 19900,
+        "acumulado": 76900
+      },
+      {
+        "hora": 12,
+        "monto": 40950,
+        "acumulado": 117850
+      },
+      {
+        "hora": 13,
+        "monto": 51650,
+        "acumulado": 169500
+      },
+      {
+        "hora": 14,
+        "monto": 33590,
+        "acumulado": 203090
+      },
+      {
+        "hora": 15,
+        "monto": 20100,
+        "acumulado": 223190
+      },
+      {
+        "hora": 16,
+        "monto": 24000,
+        "acumulado": 247190
+      },
+      {
+        "hora": 17,
+        "monto": 10350,
+        "acumulado": 257540
+      },
+      {
+        "hora": 18,
+        "monto": 13100,
+        "acumulado": 270640
+      },
+      {
+        "hora": 19,
+        "monto": 9020,
+        "acumulado": 279660
+      }
+    ],
+    "informe_mes": {},
+    "ventas_por_hora_pos": {
+      "PB1T238420182": [
+        {
+          "hora": 8,
+          "ventas": 2700,
+          "propinas": 0,
+          "acumulado": 2700
+        },
+        {
+          "hora": 9,
+          "ventas": 9200,
+          "propinas": 0,
+          "acumulado": 11900
+        },
+        {
+          "hora": 10,
+          "ventas": 36400,
+          "propinas": 0,
+          "acumulado": 48300
+        },
+        {
+          "hora": 11,
+          "ventas": 19900,
+          "propinas": 0,
+          "acumulado": 68200
+        },
+        {
+          "hora": 12,
+          "ventas": 40950,
+          "propinas": 0,
+          "acumulado": 109150
+        },
+        {
+          "hora": 13,
+          "ventas": 44750,
+          "propinas": 0,
+          "acumulado": 153900
+        },
+        {
+          "hora": 14,
+          "ventas": 18000,
+          "propinas": 0,
+          "acumulado": 171900
+        },
+        {
+          "hora": 15,
+          "ventas": 20100,
+          "propinas": 0,
+          "acumulado": 192000
+        },
+        {
+          "hora": 16,
+          "ventas": 21700,
+          "propinas": 0,
+          "acumulado": 213700
+        },
+        {
+          "hora": 17,
+          "ventas": 10350,
+          "propinas": 0,
+          "acumulado": 224050
+        },
+        {
+          "hora": 18,
+          "ventas": 13100,
+          "propinas": 0,
+          "acumulado": 237150
+        },
+        {
+          "hora": 19,
+          "ventas": 9020,
+          "propinas": 0,
+          "acumulado": 246170
+        }
+      ],
+      "6010B232511900275": [
+        {
+          "hora": 9,
+          "ventas": 8700,
+          "propinas": 870,
+          "acumulado": 8700
+        },
+        {
+          "hora": 13,
+          "ventas": 6900,
+          "propinas": 690,
+          "acumulado": 15600
+        },
+        {
+          "hora": 14,
+          "ventas": 15590,
+          "propinas": 1559,
+          "acumulado": 31190
+        },
+        {
+          "hora": 16,
+          "ventas": 2300,
+          "propinas": 230,
+          "acumulado": 33490
+        }
+      ]
+    }
+  },
+  "toteat": null,
+  "rappi": null,
+  "pedidosya": null
+}
