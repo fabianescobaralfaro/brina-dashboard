@@ -4,20 +4,46 @@
     "actualizadoEl": "04/12/2026 13:00",
     "error": null,
     "informe_dia": {
-      "periodo": "Día",
+      "monto_ventas": 387210,
+      "debito": 253820,
+      "credito": 4950,
+      "efectivo": 128440,
       "monto_neto": 0,
       "iva": 0,
-      "monto_ventas": 0,
-      "monto_exento": 0,
       "propinas": 15662,
-      "debito": 0,
-      "credito": 0,
-      "efectivo": 0,
-      "pos_breakdown": [],
-      "n_tx_debito": 0,
-      "n_tx_credito": 0,
-      "n_tx_efectivo": 0,
-      "n_tx_total": 0
+      "efectivo_propinas": 2010,
+      "efectivo_redondeo": 0,
+      "n_tx_debito": 59,
+      "n_tx_credito": 3,
+      "n_tx_efectivo": 67,
+      "n_tx_total": 129,
+      "periodo": "Personalizado",
+      "pos_breakdown": [
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 150510,
+          "debito": 136520,
+          "credito": 0,
+          "efectivo": 13990,
+          "propinas": 15662,
+          "n_tx_debito": 13,
+          "n_tx_credito": 0,
+          "n_tx_efectivo": 2,
+          "n_tx_total": 15
+        },
+        {
+          "serial": "PB1T238420182",
+          "total_ventas": 236700,
+          "debito": 117300,
+          "credito": 4950,
+          "efectivo": 114450,
+          "propinas": 0,
+          "n_tx_debito": 46,
+          "n_tx_credito": 3,
+          "n_tx_efectivo": 65,
+          "n_tx_total": 114
+        }
+      ]
     },
     "informe_semana": {
       "periodo": "Semana",
