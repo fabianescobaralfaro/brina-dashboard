@@ -1,18 +1,18 @@
 /* Generado automáticamente por scraper.py — NO editar manualmente */
 window.HAULMER_DATA = {
-  "actualizadoEl": "14/12/2026 14:01",
+  "actualizadoEl": "14/12/2026 21:12",
   "error": null,
-  "informe_dia": {
+    "informe_dia": {
     "periodo": "Día",
     "monto_neto": 0,
     "iva": 0,
-    "monto_ventas": 0,
-    "monto_exento": 0,
-    "propinas": 0,
-    "debito": 0,
-    "credito": 0,
-    "efectivo": 0,
-    "pos_breakdown": [],
+    "monto_ventas": 306790,
+    "monto_exento": 306790,
+    "propinas": 1684,
+    "debito": 173240,
+    "credito": 11400,
+    "efectivo": 122150,
+    "pos_breakdown": [{"serial": "6010B232511900275", "total_ventas": 16840, "debito": 16840, "credito": 0, "efectivo": 0, "propinas": 1684, "n_tx_debito": 2, "n_tx_credito": 0, "n_tx_efectivo": 0, "n_tx_total": 2}, {"serial": "PB1T238420182", "total_ventas": 289950, "debito": 156400, "credito": 11400, "efectivo": 122150, "propinas": 0, "n_tx_debito": 48, "n_tx_credito": 6, "n_tx_efectivo": 46, "n_tx_total": 100}],
     "n_tx_debito": 0,
     "n_tx_credito": 0,
     "n_tx_efectivo": 0,
@@ -20,35 +20,69 @@ window.HAULMER_DATA = {
   },
   "informe_semana": {
     "periodo": "Semana",
-    "monto_neto": 0,
-    "iva": 0,
-    "monto_ventas": 0,
-    "monto_exento": 0,
-    "propinas": 0,
-    "debito": 0,
-    "credito": 0,
-    "efectivo": 0,
-    "pos_breakdown": [],
-    "n_tx_debito": 0,
-    "n_tx_credito": 0,
-    "n_tx_efectivo": 0,
-    "n_tx_total": 0
+    "monto_neto": 257796,
+    "iva": 48994,
+    "monto_ventas": 306790,
+    "monto_exento": 306790,
+    "propinas": 1684,
+    "debito": 174924,
+    "credito": 11400,
+    "efectivo": 122150,
+    "pos_breakdown": [
+      {
+        "serial": "PB1T238420182",
+        "total_ventas": 289950,
+        "debito": 156400,
+        "credito": 11400,
+        "efectivo": 122150,
+        "propinas": 0
+      },
+      {
+        "serial": "6010B232511900275",
+        "total_ventas": 18524,
+        "debito": 18524,
+        "credito": 0,
+        "efectivo": 0,
+        "propinas": 0
+      }
+    ],
+    "n_tx_debito": 50,
+    "n_tx_credito": 6,
+    "n_tx_efectivo": 46,
+    "n_tx_total": 102
   },
   "informe_mes": {
     "periodo": "Mes",
-    "monto_neto": 0,
-    "iva": 0,
-    "monto_ventas": 0,
-    "monto_exento": 0,
-    "propinas": 0,
-    "debito": 0,
-    "credito": 0,
-    "efectivo": 0,
-    "pos_breakdown": [],
-    "n_tx_debito": 0,
-    "n_tx_credito": 0,
-    "n_tx_efectivo": 0,
-    "n_tx_total": 0
+    "monto_neto": 257796,
+    "iva": 48994,
+    "monto_ventas": 306790,
+    "monto_exento": 306790,
+    "propinas": 1684,
+    "debito": 174924,
+    "credito": 11400,
+    "efectivo": 122150,
+    "pos_breakdown": [
+      {
+        "serial": "PB1T238420182",
+        "total_ventas": 289950,
+        "debito": 156400,
+        "credito": 11400,
+        "efectivo": 122150,
+        "propinas": 0
+      },
+      {
+        "serial": "6010B232511900275",
+        "total_ventas": 18524,
+        "debito": 18524,
+        "credito": 0,
+        "efectivo": 0,
+        "propinas": 0
+      }
+    ],
+    "n_tx_debito": 50,
+    "n_tx_credito": 6,
+    "n_tx_efectivo": 46,
+    "n_tx_total": 102
   },
   "dte": {
     "total_declarado": 0,
@@ -65,39 +99,83 @@ window.HAULMER_DATA = {
     "abonos": [
       {
         "fecha": "14/12/2026",
-        "ventas_abonadas": 30550,
-        "comision": 609,
-        "total_abonado": 29941
+        "ventas_abonadas": 28600,
+        "comision": 571,
+        "total_abonado": 28029
       }
     ],
-    "total_abonado": 29941,
-    "total_comision": 609,
+    "total_abonado": 28029,
+    "total_comision": 571,
     "comision_pct": 1.99,
     "transacciones_hoy": [
       {
-        "n_tx": "700084277922",
-        "monto": 2400,
+        "n_tx": "700084348660",
+        "monto": 4150,
+        "tipo": "Crédito",
+        "estado": "Aprobada",
+        "fecha": "14-12-2026",
+        "comision_pct": 1.99,
+        "comision_valor": 83,
+        "neto": 4067,
+        "serial": "600084360346"
+      },
+      {
+        "n_tx": "600084360346",
+        "monto": 2650,
         "tipo": "Débito",
         "estado": "Aprobada",
         "fecha": "14-12-2026",
         "comision_pct": 1.99,
-        "comision_valor": 48,
-        "neto": 2352,
-        "serial": "600084287121"
+        "comision_valor": 53,
+        "neto": 2597,
+        "serial": "100035197439"
       },
       {
-        "n_tx": "600084287121",
-        "monto": 5150,
+        "n_tx": "100035197439",
+        "monto": 400,
+        "tipo": "Crédito",
+        "estado": "Aprobada",
+        "fecha": "14-12-2026",
+        "comision_pct": 1.99,
+        "comision_valor": 8,
+        "neto": 392,
+        "serial": "600084354413"
+      },
+      {
+        "n_tx": "600084354413",
+        "monto": 1400,
+        "tipo": "Crédito",
+        "estado": "Aprobada",
+        "fecha": "14-12-2026",
+        "comision_pct": 1.99,
+        "comision_valor": 28,
+        "neto": 1372,
+        "serial": "700084319697"
+      },
+      {
+        "n_tx": "700084319697",
+        "monto": 2650,
         "tipo": "Débito",
         "estado": "Aprobada",
         "fecha": "14-12-2026",
         "comision_pct": 1.99,
-        "comision_valor": 102,
-        "neto": 5048,
-        "serial": "110026989353"
+        "comision_valor": 53,
+        "neto": 2597,
+        "serial": "600084330768"
       },
       {
-        "n_tx": "110026989353",
+        "n_tx": "600084330768",
+        "monto": 2650,
+        "tipo": "Débito",
+        "estado": "Aprobada",
+        "fecha": "14-12-2026",
+        "comision_pct": 1.99,
+        "comision_valor": 53,
+        "neto": 2597,
+        "serial": "600084330721"
+      },
+      {
+        "n_tx": "600084330721",
         "monto": 4400,
         "tipo": "Débito",
         "estado": "Aprobada",
@@ -105,87 +183,43 @@ window.HAULMER_DATA = {
         "comision_pct": 1.99,
         "comision_valor": 88,
         "neto": 4312,
-        "serial": "110026988526"
+        "serial": "900093021966"
       },
       {
-        "n_tx": "110026988526",
-        "monto": 7100,
+        "n_tx": "900093021966",
+        "monto": 1900,
         "tipo": "Débito",
         "estado": "Aprobada",
         "fecha": "14-12-2026",
         "comision_pct": 1.99,
-        "comision_valor": 141,
-        "neto": 6959,
-        "serial": "600084282508"
+        "comision_valor": 38,
+        "neto": 1862,
+        "serial": "600084328162"
       },
       {
-        "n_tx": "600084282508",
-        "monto": 1750,
+        "n_tx": "600084328162",
+        "monto": 1500,
         "tipo": "Débito",
         "estado": "Aprobada",
         "fecha": "14-12-2026",
         "comision_pct": 1.99,
-        "comision_valor": 35,
-        "neto": 1715,
-        "serial": "900092972353"
+        "comision_valor": 30,
+        "neto": 1470,
+        "serial": "900093008566"
       },
       {
-        "n_tx": "900092972353",
-        "monto": 1400,
+        "n_tx": "900093008566",
+        "monto": 6900,
         "tipo": "Débito",
         "estado": "Aprobada",
         "fecha": "14-12-2026",
         "comision_pct": 1.99,
-        "comision_valor": 28,
-        "neto": 1372,
-        "serial": "600084277442"
-      },
-      {
-        "n_tx": "600084277442",
-        "monto": 1650,
-        "tipo": "Débito",
-        "estado": "Aprobada",
-        "fecha": "14-12-2026",
-        "comision_pct": 1.99,
-        "comision_valor": 33,
-        "neto": 1617,
-        "serial": "700084264399"
-      },
-      {
-        "n_tx": "700084264399",
-        "monto": 3900,
-        "tipo": "Débito",
-        "estado": "Aprobada",
-        "fecha": "14-12-2026",
-        "comision_pct": 1.99,
-        "comision_valor": 78,
-        "neto": 3822,
-        "serial": "110026981467"
-      },
-      {
-        "n_tx": "110026981467",
-        "monto": 1150,
-        "tipo": "Crédito",
-        "estado": "Aprobada",
-        "fecha": "14-12-2026",
-        "comision_pct": 1.99,
-        "comision_valor": 23,
-        "neto": 1127,
-        "serial": "110026979069"
-      },
-      {
-        "n_tx": "110026979069",
-        "monto": 1650,
-        "tipo": "Crédito",
-        "estado": "Aprobada",
-        "fecha": "14-12-2026",
-        "comision_pct": 1.99,
-        "comision_valor": 33,
-        "neto": 1617,
+        "comision_valor": 137,
+        "neto": 6763,
         "serial": "PB1T238420182"
       }
     ],
-    "total_ventas_hoy": 30550,
+    "total_ventas_hoy": 28600,
     "n_transacciones_hoy": 10
   },
   "ventas_hoy": {
