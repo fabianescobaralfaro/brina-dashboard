@@ -97,43 +97,43 @@
       },
       {
         "hora": 13,
-        "monto": 18530,
-        "acumulado": 32930
+        "monto": 19030,
+        "acumulado": 33430
       },
       {
         "hora": 14,
         "monto": 22800,
-        "acumulado": 55730
+        "acumulado": 56230
       },
       {
         "hora": 15,
         "monto": 14250,
-        "acumulado": 69980
+        "acumulado": 70480
       },
       {
         "hora": 16,
         "monto": 13590,
-        "acumulado": 83570
+        "acumulado": 84070
       },
       {
         "hora": 17,
         "monto": 3300,
-        "acumulado": 86870
+        "acumulado": 87370
       },
       {
         "hora": 18,
         "monto": 14550,
-        "acumulado": 101420
+        "acumulado": 101920
       },
       {
         "hora": 19,
         "monto": 5500,
-        "acumulado": 106920
+        "acumulado": 107420
       },
       {
         "hora": 20,
         "monto": 650,
-        "acumulado": 107570
+        "acumulado": 108070
       }
     ],
     "ventas_por_hora_pos": {
@@ -164,51 +164,51 @@
         },
         {
           "hora": 13,
-          "ventas": 9650,
+          "ventas": 10150,
           "propinas": 0,
-          "acumulado": 24050
+          "acumulado": 24550
         },
         {
           "hora": 14,
           "ventas": 22800,
           "propinas": 0,
-          "acumulado": 46850
+          "acumulado": 47350
         },
         {
           "hora": 15,
           "ventas": 14250,
           "propinas": 0,
-          "acumulado": 61100
+          "acumulado": 61600
         },
         {
           "hora": 16,
           "ventas": 6100,
           "propinas": 0,
-          "acumulado": 67200
+          "acumulado": 67700
         },
         {
           "hora": 17,
           "ventas": 3300,
           "propinas": 0,
-          "acumulado": 70500
+          "acumulado": 71000
         },
         {
           "hora": 18,
           "ventas": 14550,
           "propinas": 0,
-          "acumulado": 85050
+          "acumulado": 85550
         },
         {
           "hora": 19,
           "ventas": 5500,
           "propinas": 0,
-          "acumulado": 90550
+          "acumulado": 91050
         },
         {
           "hora": 20,
           "ventas": 650,
           "propinas": 0,
-          "acumulado": 91200
+          "acumulado": 91700
         }
       ],
       "6010B232511900275": [
