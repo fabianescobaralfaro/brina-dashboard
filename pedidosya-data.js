@@ -6,15 +6,15 @@ window.PEDIDOSYA_DATA = {
   "cerrado_razon": null,
   "tier": "NONE",
   "tier_periodo": {
-    "desde": "",
-    "hasta": ""
+    "desde": "2026-09-01",
+    "hasta": "2026-11-30"
   },
   "metricas_tier": {
-    "calificacion": "0",
-    "pedidos_volumen": "0",
-    "tasa_fallo": "0",
-    "pedidos_incorrectos": "0",
-    "tiempo_espera": "0"
+    "calificacion": "4.2",
+    "pedidos_volumen": "5",
+    "tasa_fallo": "40",
+    "pedidos_incorrectos": "40",
+    "tiempo_espera": "120"
   },
   "benchmark": {
     "fecha_datos": "",
@@ -28,5 +28,5 @@ window.PEDIDOSYA_DATA = {
   },
   "performance_7d": [],
   "heatmap": [],
-  "actualizadoEl": "14/12/2026 14:03"
+  "actualizadoEl": "21/12/2026 17:10"
 };
