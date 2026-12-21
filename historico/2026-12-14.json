@@ -2,39 +2,48 @@
   "fecha": "2026-12-14",
   "haulmer": {
     "actualizadoEl": "14/12/2026 21:49",
-    "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://espacio.haulmer.com/Soc.%20de%20Inversiones%20Escobar%20Iturra/pagos/d6ecbc07-f935-4d06-bf7e-111deae54cc3/transactions/list\", waiting until \"domcontentloaded\"\n",
+    "error": null,
     "informe_dia": {
-      "periodo": "Día",
-      "monto_neto": 257796,
-      "iva": 48994,
       "monto_ventas": 306790,
-      "monto_exento": 306790,
-      "propinas": 1684,
-      "debito": 174924,
+      "debito": 173240,
       "credito": 11400,
       "efectivo": 122150,
+      "monto_neto": 0,
+      "iva": 0,
+      "propinas": 1684,
+      "efectivo_propinas": 0,
+      "efectivo_redondeo": 0,
+      "n_tx_debito": 50,
+      "n_tx_credito": 6,
+      "n_tx_efectivo": 46,
+      "n_tx_total": 102,
+      "periodo": "Personalizado",
       "pos_breakdown": [
+        {
+          "serial": "6010B232511900275",
+          "total_ventas": 16840,
+          "debito": 16840,
+          "credito": 0,
+          "efectivo": 0,
+          "propinas": 1684,
+          "n_tx_debito": 2,
+          "n_tx_credito": 0,
+          "n_tx_efectivo": 0,
+          "n_tx_total": 2
+        },
         {
           "serial": "PB1T238420182",
           "total_ventas": 289950,
           "debito": 156400,
           "credito": 11400,
           "efectivo": 122150,
-          "propinas": 0
-        },
-        {
-          "serial": "6010B232511900275",
-          "total_ventas": 18524,
-          "debito": 18524,
-          "credito": 0,
-          "efectivo": 0,
-          "propinas": 0
+          "propinas": 0,
+          "n_tx_debito": 48,
+          "n_tx_credito": 6,
+          "n_tx_efectivo": 46,
+          "n_tx_total": 100
         }
-      ],
-      "n_tx_debito": 50,
-      "n_tx_credito": 6,
-      "n_tx_efectivo": 46,
-      "n_tx_total": 102
+      ]
     },
     "informe_semana": {
       "periodo": "Semana",
@@ -115,7 +124,169 @@
     },
     "abonos": {},
     "ventas_hoy": {},
-    "ventas_por_hora": []
+    "ventas_por_hora": [
+      {
+        "hora": 8,
+        "monto": 18050,
+        "acumulado": 18050
+      },
+      {
+        "hora": 9,
+        "monto": 22300,
+        "acumulado": 40350
+      },
+      {
+        "hora": 10,
+        "monto": 14400,
+        "acumulado": 54750
+      },
+      {
+        "hora": 11,
+        "monto": 24600,
+        "acumulado": 79350
+      },
+      {
+        "hora": 12,
+        "monto": 29640,
+        "acumulado": 108990
+      },
+      {
+        "hora": 13,
+        "monto": 42550,
+        "acumulado": 151540
+      },
+      {
+        "hora": 14,
+        "monto": 39600,
+        "acumulado": 191140
+      },
+      {
+        "hora": 15,
+        "monto": 19950,
+        "acumulado": 211090
+      },
+      {
+        "hora": 16,
+        "monto": 19450,
+        "acumulado": 230540
+      },
+      {
+        "hora": 17,
+        "monto": 15950,
+        "acumulado": 246490
+      },
+      {
+        "hora": 18,
+        "monto": 4500,
+        "acumulado": 250990
+      },
+      {
+        "hora": 19,
+        "monto": 26100,
+        "acumulado": 277090
+      },
+      {
+        "hora": 20,
+        "monto": 29700,
+        "acumulado": 306790
+      }
+    ],
+    "ventas_por_hora_pos": {
+      "PB1T238420182": [
+        {
+          "hora": 8,
+          "ventas": 18050,
+          "propinas": 0,
+          "acumulado": 18050
+        },
+        {
+          "hora": 9,
+          "ventas": 10500,
+          "propinas": 0,
+          "acumulado": 28550
+        },
+        {
+          "hora": 10,
+          "ventas": 14400,
+          "propinas": 0,
+          "acumulado": 42950
+        },
+        {
+          "hora": 11,
+          "ventas": 24600,
+          "propinas": 0,
+          "acumulado": 67550
+        },
+        {
+          "hora": 12,
+          "ventas": 24600,
+          "propinas": 0,
+          "acumulado": 92150
+        },
+        {
+          "hora": 13,
+          "ventas": 42550,
+          "propinas": 0,
+          "acumulado": 134700
+        },
+        {
+          "hora": 14,
+          "ventas": 39600,
+          "propinas": 0,
+          "acumulado": 174300
+        },
+        {
+          "hora": 15,
+          "ventas": 19950,
+          "propinas": 0,
+          "acumulado": 194250
+        },
+        {
+          "hora": 16,
+          "ventas": 19450,
+          "propinas": 0,
+          "acumulado": 213700
+        },
+        {
+          "hora": 17,
+          "ventas": 15950,
+          "propinas": 0,
+          "acumulado": 229650
+        },
+        {
+          "hora": 18,
+          "ventas": 4500,
+          "propinas": 0,
+          "acumulado": 234150
+        },
+        {
+          "hora": 19,
+          "ventas": 26100,
+          "propinas": 0,
+          "acumulado": 260250
+        },
+        {
+          "hora": 20,
+          "ventas": 29700,
+          "propinas": 0,
+          "acumulado": 289950
+        }
+      ],
+      "6010B232511900275": [
+        {
+          "hora": 9,
+          "ventas": 11800,
+          "propinas": 1180,
+          "acumulado": 11800
+        },
+        {
+          "hora": 12,
+          "ventas": 5040,
+          "propinas": 504,
+          "acumulado": 16840
+        }
+      ]
+    }
   },
   "pedidosya": {
     "error": null,
