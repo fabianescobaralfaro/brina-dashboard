@@ -81,38 +81,38 @@
       },
       {
         "hora": 14,
-        "monto": 53520,
-        "acumulado": 192450
+        "monto": 55020,
+        "acumulado": 193950
       },
       {
         "hora": 15,
         "monto": 55550,
-        "acumulado": 248000
+        "acumulado": 249500
       },
       {
         "hora": 16,
         "monto": 32070,
-        "acumulado": 280070
+        "acumulado": 281570
       },
       {
         "hora": 17,
         "monto": 63470,
-        "acumulado": 343540
+        "acumulado": 345040
       },
       {
         "hora": 18,
         "monto": 6100,
-        "acumulado": 349640
+        "acumulado": 351140
       },
       {
         "hora": 19,
         "monto": 3400,
-        "acumulado": 353040
+        "acumulado": 354540
       },
       {
         "hora": 20,
         "monto": 920,
-        "acumulado": 353960
+        "acumulado": 355460
       }
     ],
     "informe_mes": {},
@@ -156,45 +156,45 @@
         },
         {
           "hora": 14,
-          "ventas": 14250,
+          "ventas": 15750,
           "propinas": 0,
-          "acumulado": 120850
+          "acumulado": 122350
         },
         {
           "hora": 15,
           "ventas": 6550,
           "propinas": 0,
-          "acumulado": 127400
+          "acumulado": 128900
         },
         {
           "hora": 16,
           "ventas": 11600,
           "propinas": 0,
-          "acumulado": 139000
+          "acumulado": 140500
         },
         {
           "hora": 17,
           "ventas": 47980,
           "propinas": 0,
-          "acumulado": 186980
+          "acumulado": 188480
         },
         {
           "hora": 18,
           "ventas": 6100,
           "propinas": 0,
-          "acumulado": 193080
+          "acumulado": 194580
         },
         {
           "hora": 19,
           "ventas": 3400,
           "propinas": 0,
-          "acumulado": 196480
+          "acumulado": 197980
         },
         {
           "hora": 20,
           "ventas": 920,
           "propinas": 0,
-          "acumulado": 197400
+          "acumulado": 198900
         }
       ],
       "6010B232511900275": [
